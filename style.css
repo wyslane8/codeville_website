@@ -89,24 +89,25 @@ nav a {
 }
 
 button {
-    background-color: var(--color1);
+    background-color: #F00;
     border-radius: 10px;
     color: white;
     border: none;
     padding: 10px 20px;
     cursor: pointer;
     margin-top: 10px;
-    transition: padding 0.3s;
+    transition: all 3s;
 }
 
 button:hover {
-    background-color: var(--color2);
-    padding: 10px 40px;
+    background-color: #0F0;
+    padding: 100px 400px;
+    font-size: 10rem;
 }
 
 .indice{
   border: 3px solid var(--color2);
-  background-color: var(--color4);
+  background-color: yellowgreen;
   color: white;
   border-radius: 5px;
   text-align: center;
